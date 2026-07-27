@@ -122,10 +122,11 @@ a:hover {
   align-items: center;
   text-align: center;
   padding-top: 4rem;
-  background-image: url('/background.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-color: var(--bg);
+  background-image: 
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 50px 50px;
 }
 
 .hero::before {
@@ -135,7 +136,7 @@ a:hover {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(to bottom, transparent 60%, var(--bg) 100%);
+  background: radial-gradient(circle at center, transparent 0%, var(--bg) 80%);
   pointer-events: none;
 }
 
@@ -425,13 +426,13 @@ a:hover {
 
 /* Light Theme Overrides */
 [data-theme="light"] .hero {
-  background-image: url('/background-light.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+  background-color: var(--bg);
+  background-image: 
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
 }
 [data-theme="light"] .hero::before {
-  background: linear-gradient(to bottom, transparent 40%, var(--bg) 100%);
+  background: radial-gradient(circle at center, transparent 0%, var(--bg) 80%);
 }
 [data-theme="light"] .header {
   background: linear-gradient(to bottom, rgba(245, 243, 239, 0.95), transparent);

@@ -152,11 +152,16 @@ function Projects() {
                 <span style={{ color: 'var(--gold)', fontSize: '0.85rem', fontFamily: 'var(--font-body)' }}>{project.date}</span>
               </div>
               <p style={{ color: 'var(--muted)', marginBottom: '1.5rem' }}>{project.description}</p>
-              <div className="vault-pills">
+              <div className="vault-pills" style={{ marginBottom: project.url ? '1.5rem' : '0' }}>
                 {project.tags.map((tag, tIndex) => (
                   <span className="vault-pill" key={tIndex}>{tag}</span>
                 ))}
               </div>
+              {project.url && (
+                <a href={project.url} target="_blank" rel="noreferrer" style={{ color: 'var(--gold)', textDecoration: 'none', fontSize: '0.9rem', fontWeight: 'bold', display: 'inline-block', marginTop: 'auto' }}>
+                  View Project ↗
+                </a>
+              )}
             </div>
           ))}
         </div>
@@ -168,6 +173,7 @@ function Projects() {
 function Education() {
   const { titlePrefix, titleHighlight, subtitle, education } = userData.educationSection;
   const { certifications } = userData.certificationsSection;
+  const { trainings } = userData.trainingSection;
   
   return (
     <section className="section" id="experience">
@@ -199,6 +205,18 @@ function Education() {
         <div className="vault-pills">
            {certifications.map((cert, index) => (
               <span className="vault-pill" style={{ padding: '0.8rem 1.5rem', fontSize: '1rem' }} key={index}>✦ {cert}</span>
+           ))}
+        </div>
+
+        <div className="vault-header" style={{ marginTop: '6rem' }}>
+          <h2 className="vault-title">
+            Professional <span className="vault-title-highlight">Training</span>
+          </h2>
+        </div>
+        
+        <div className="vault-pills">
+           {trainings.map((training, index) => (
+              <span className="vault-pill" style={{ padding: '0.8rem 1.5rem', fontSize: '1rem' }} key={index}>✦ {training}</span>
            ))}
         </div>
       </div>

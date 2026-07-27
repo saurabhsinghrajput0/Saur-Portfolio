@@ -55,7 +55,50 @@ export const userData = {
         title: "Flight-Route-Optimization",
         date: "2025",
         description: "A Java-based application that efficiently determines the best air travel routes between major cities by applying core concepts of Data Structures and Algorithms (DSA). In this system, airports are represented as nodes, and flight connections are modeled as weighted edges within a graph structure. By using efficient data representations such as adjacency lists, hash maps, and priority queues (min-heaps), the system ensures fast and accurate route computations.",
-        tags: ["Java", "DSA", "Graphs", "Priority Queues", "Hash Maps"]
+        tags: ["Java", "DSA", "Graphs", "Priority Queues", "Hash Maps"],
+        url: "https://github.com/saurabhsinghrajput0/Flight-Route-Otimization"
+      },
+      {
+        title: "EcoBin-Tracker",
+        date: "2026",
+        description: "A project tracking ecological bins and waste management.",
+        tags: ["JavaScript"],
+        url: "https://github.com/saurabhsinghrajput0/EcoBin-Tracker"
+      },
+      {
+        title: "Student-Teacher-Project-Management-System",
+        date: "2026",
+        description: "A management system facilitating project collaboration between students and teachers.",
+        tags: ["JavaScript"],
+        url: "https://github.com/saurabhsinghrajput0/Student-Teacher-Project-Management-System"
+      },
+      {
+        title: "JAVA-DSA",
+        date: "2026",
+        description: "A comprehensive repository focusing on core Java and Data Structures and Algorithms.",
+        tags: ["Java", "DSA"],
+        url: "https://github.com/saurabhsinghrajput0/JAVA-DSA"
+      },
+      {
+        title: "Saur-Portfolio",
+        date: "2026",
+        description: "My personal portfolio website showcasing my skills, projects, and academic journey.",
+        tags: ["JavaScript", "React", "CSS"],
+        url: "https://github.com/saurabhsinghrajput0/Saur-Portfolio"
+      },
+      {
+        title: "react-",
+        date: "2026",
+        description: "A foundational React-based project.",
+        tags: ["JavaScript", "React"],
+        url: "https://github.com/saurabhsinghrajput0/react-"
+      },
+      {
+        title: "RRGI3",
+        date: "2026",
+        description: "A web project developed with HTML structure.",
+        tags: ["HTML"],
+        url: "https://github.com/saurabhsinghrajput0/RRGI3"
       }
     ]
   },
@@ -93,6 +136,15 @@ export const userData = {
     certifications: [
       "Python Basics - Infosys Springboard",
       "Java Basic - Hackerrank"
+    ]
+  },
+  
+  trainingSection: {
+    titlePrefix: "Professional",
+    titleHighlight: "Training",
+    subtitle: "Completed training programs.",
+    trainings: [
+      "DSA Java by Train X"
     ]
   }
 };
